@@ -50,7 +50,7 @@ For a sample copy, run `sframe comp init --template 051 --json`. For an animated
 
 ### Pinned scripts and integrity
 
-- [sframe-sdk.min.js](https://cdn.jsdelivr.net/gh/Script-Frame/sframe-sdk@v1.0.0/dist/sframe-sdk.min.js) · `sha256-Y3ZAcDDpY5a3QvedjMJJXDHrQSIBHLa2yDeiZbj7gvw=`
+- [sframe-sdk.min.js](https://cdn.jsdelivr.net/gh/Script-Frame/sframe-sdk@v1.0.1-dev.0/dist/sframe-sdk.min.js) · `sha256-TqIaDUXgTcBCOjIOcHdZLkrG3vS2uO3N1ec3N7TwJ6I=`
 
 ## Review
 

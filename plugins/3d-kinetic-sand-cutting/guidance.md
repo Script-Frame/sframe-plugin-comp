@@ -50,7 +50,7 @@ For a sample copy, run `sframe comp init --template 030 --json`. For an animated
 
 ### Pinned scripts and integrity
 
-- [sframe-sdk.min.js](https://cdn.jsdelivr.net/gh/Script-Frame/sframe-sdk@v1.0.0/dist/sframe-sdk.min.js) · `sha256-Y3ZAcDDpY5a3QvedjMJJXDHrQSIBHLa2yDeiZbj7gvw=`
+- [sframe-sdk.min.js](https://cdn.jsdelivr.net/gh/Script-Frame/sframe-sdk@v1.0.1-dev.0/dist/sframe-sdk.min.js) · `sha256-TqIaDUXgTcBCOjIOcHdZLkrG3vS2uO3N1ec3N7TwJ6I=`
 - [three.module.min.js](https://cdn.jsdelivr.net/npm/three@0.185.0/build/three.module.min.js) · `sha256-hrzuJItk9EvPwjwzGudGGQYZV9WcqwQBcdy2+1kAvrY=`
 - [three.core.min.js](https://cdn.jsdelivr.net/npm/three@0.185.0/build/three.core.min.js) · `sha256-Dp3SeT4B0NnrTyqwC0/83USIJ16+vuXDH6jTR7wp8L8=`
 
